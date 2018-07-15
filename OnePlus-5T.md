@@ -1,0 +1,55 @@
+# OnePlus 5T - dumpling
+
+# Notes on Official Treble implementation
+While the 5T does have official treble support from the OEM, as of right now, the official treble implementation is NOT supported. It is mandatory for you to install the latest Mokee ROM nightly from their official website before flashing this GSI. DECRYPTION IS A MUST IN ORDER TO GET THIS BOOTING ON THIS DEVICE!!!
+
+## Hardware Support
+
+* Camera:
+> Working including OOS Camera and GCam, quality may be potato for OOS Camera but it's pretty good with GCam. Proprietary stuff like portrait mode will not be working in OOS Camera.
+
+* Speaker / Microphone
+> Working with no issues.
+
+* Bluetooth
+> Only connection as been tested so far with no issues.
+
+* Wifi
+> Working with no issues.
+
+* SIM / Mobile Data / ingoing voice calls / outgoing voice calls
+> 2G - 4G+ working with no issues, in-call audio is working with the in-call audio fix.
+
+* VoLTE
+> Not working.
+
+* Fingerprint Reader
+> Not even detected, no option to enrol fingerprints.
+
+* 3.5mm audio jack
+> Working but no HiRes API support (reported bu USB Audio Player Pro).
+***
+## Working Tested Vendors
+
+> Mokee ROM
+
+***
+## Additional Installation Notes
+
+[If you are stuck, read this post for step-by-step installation.](https://forum.xda-developers.com/showpost.php?p=77078240&postcount=14)
+
+***
+## Known Bugs
+
+> MTP isn't working, even with the workaround.
+> ADB is detected but when doing "adb devices", it will stay on the "connected" status so you can't issue any adb commands via PC.
+> Fingerprint not even detected, no option to enrol in security settings.
+
+***
+
+
+## Tested By:
+* Name - Version - Date
+> ZeroInfinity - P-DP3-sGSI - 2018/07/15
+
+Template created by @zguithues
