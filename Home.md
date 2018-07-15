@@ -15,3 +15,4 @@ Devices where someone has claimed to have successfully booted a version of P sem
 |[[Zuk Z2 Plus and Z2 Pro]]|z2_plus and z2_row||A|arm64|
 |[[Redmi Note 4]]|mido||A|arm64|
 |[[LG V30]]|joan||A|arm64|
+|[[Redmi 4 Prime]]|markw||A|arm64|
