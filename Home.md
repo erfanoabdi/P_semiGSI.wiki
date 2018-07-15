@@ -1,5 +1,7 @@
 _Most parts of this wiki taken from https://github.com/phhusson/treble_experimentations/wiki_
 
+TODO ::: put this on wiki https://del.dog/iyaqobarey.coffeescript
+
 ### Device List
 
 Devices where someone has claimed to have successfully booted a version of P semi-GSI are recorded here.  The level of hardware support (e.g. Wi-Fi, NFC, Bluetooth...) may vary; please refer to the device-specific page for comments on hardware support.
