@@ -7,6 +7,7 @@ While the 5T does have official treble support from the OEM, as of right now, th
 
 * Camera:
 > Working including OOS Camera and GCam, quality may be potato for OOS Camera but it's pretty good with GCam. Proprietary stuff like portrait mode will not be working in OOS Camera.
+> Front camera working on OOS Camera, but it is NOT working on GCam.
 
 * Speaker / Microphone
 > Working with no issues.
