@@ -1,0 +1,12 @@
+_Most parts of this wiki taken from https://github.com/phhusson/treble_experimentations/wiki_
+
+### Device List
+
+Devices where someone has claimed to have successfully booted a version of P semi-GSI are recorded here.  The level of hardware support (e.g. Wi-Fi, NFC, Bluetooth...) may vary; please refer to the device-specific page for comments on hardware support.
+
+**Device testers/maintainers:**  In additional to hardware support information, please record or give a pointer to at least one known-good factory-image/system-image configuration in a device-specific page (i.e. when a system image successfully boots on your device, please let others know what system image you used and what factory image you flashed over top of, and also any special flashing instructions).  There is a device-specific wiki template here:  [[New-Devices-Template-WIP]].
+
+|Device Name|Codename|Support from OEM|Partition Style|Architecture|
+|:-:|:-:|:-:|:-:|:-:|
+|[[Xiaomi Redmi Note 5 / Note 5 Pro (India)]]|whyred|✓|A|arm64|
+|[[Zuk Z2 Plus and Z2 Pro]]|z2_plus and z2_row||A|arm64|
