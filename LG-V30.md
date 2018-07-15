@@ -49,6 +49,6 @@ ADB is broken, will only stay on "connecting", log found here: https://hastebin.
 ***
 
 ## Tested By:
-* SGCMarkus - H930 - 15.07.2018
+* SGCMarkus - P-DP3-sGSI - 15.07.2018
 
 Template created by @zguithues
