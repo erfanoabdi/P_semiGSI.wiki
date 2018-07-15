@@ -17,7 +17,7 @@
 > Working .
 
 * SIM / Mobile Data / ingoing voice calls / outgoing voice calls
-> 2G - 4G+ working with no issues, in-call audio not working . also tried fix still not working .
+> 2G - 4G+ working with no issues, in-call audio also working after fix incall2.zip  .
 > Need create a APN for fix data connection .
 
 * VoLTE
