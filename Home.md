@@ -10,6 +10,7 @@ Devices where someone has claimed to have successfully booted a version of P sem
 
 |Device Name|Codename|Support from OEM|Partition Style|Architecture|
 |:-:|:-:|:-:|:-:|:-:|
+|[[OnePlus 5T]]|dumpling|✓*|A|arm64|
 |[[Xiaomi Redmi Note 5 / Note 5 Pro (India)]]|whyred|✓|A|arm64|
 |[[Zuk Z2 Plus and Z2 Pro]]|z2_plus and z2_row||A|arm64|
 |[[Redmi Note 4]]|mido||A|arm64|
