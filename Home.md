@@ -17,3 +17,4 @@ Devices where someone has claimed to have successfully booted a version of P sem
 |[[LG V30]]|joan||A|arm64|
 |[[Redmi 4 Prime]]|markw||A|arm64|
 |[[Redmi 4X]]|santoni||A|arm64
+|[[Lenovo P2]]|kuntao||A|arm64
