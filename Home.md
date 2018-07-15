@@ -16,3 +16,4 @@ Devices where someone has claimed to have successfully booted a version of P sem
 |[[Redmi Note 4]]|mido||A|arm64|
 |[[LG V30]]|joan||A|arm64|
 |[[Redmi 4 Prime]]|markw||A|arm64|
+|[[Redmi 4X]]|santoni|A|arm64
