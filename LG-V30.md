@@ -15,7 +15,7 @@
 > Broken
 
 * SIM / Mobile Data / ingoing voice calls / outgoing voice calls
-> Works, might need to manually add APN for Data, check additional Installation Notes
+> Works, might need to manually add APN for Data, check additional Installation Notes, no need for incall audio fix
 
 * VoLTE
 > Broken
