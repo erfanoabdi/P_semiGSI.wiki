@@ -26,8 +26,12 @@ While the 5T does have official treble support from the OEM, as of right now, th
 * Fingerprint Reader
 > Not even detected, no option to enrol fingerprints.
 
-* 3.5mm audio jack
-> Working but no HiRes API support (reported by USB Audio Player Pro).
+* 3.5mm audio jack / USB Audio
+> Working but no HiRes API support.
+> USB Audio not working with USB Audio Player Pro but works fine with most music players.
+
+* USB OTG
+> Working with no issues.
 ***
 ## Working Tested Vendors
 
