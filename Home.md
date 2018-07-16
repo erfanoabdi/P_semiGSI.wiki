@@ -21,3 +21,4 @@ Devices where someone has claimed to have successfully booted a version of P sem
 |[[Lenovo P2]]|kuntao||A|arm64
 |[[Redmi 3s/3x/Prime]]|land||A|arm64
 |[[Xiaomi Mi 6]]|sagit||A|arm64
+|[[Moto G5]]|cedric||A|arm64
