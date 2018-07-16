@@ -43,6 +43,6 @@ Install incall2.zip to fix incall audio
 
 
 ## Tested By:
-* rupansh - Device Specifics - 14/7/18 - 16/7/18 (DD/MM/YY)
+* rupansh - land - 16/7/18 (DD/MM/YY)
 
 Template created by @zguithues
