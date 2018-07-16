@@ -49,8 +49,6 @@ open the file wake_gesture and change the value to 1.
 ***
 ## Additional Notes
 
-> Double Tap to Wake (DT2W) doesn't work
-
 > (Gesture) Lift to check phone doesn't work
 
 > (Gesture) Swipe fingerprint for notifications doesn't work
