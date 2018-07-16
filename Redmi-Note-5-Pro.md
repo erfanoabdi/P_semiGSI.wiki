@@ -40,7 +40,11 @@ Booted on mokee
 ***
 ## Additional Installation Notes
 
-Rooted using Magisk-v16.6(1662).zip Link https://t.me/PsemiGSI/18656
+> Rooted using Magisk-v16.6(1662).zip Link https://t.me/PsemiGSI/18656
+
+> To enable Double Tap to Wake, in the following location,
+"/sys/devices/soc/c175000.i2c/i2c-1/1-0020/input/input2/wake_gesture"
+open the file wake_gesture and change the value to 1.
 
 ***
 ## Additional Notes
