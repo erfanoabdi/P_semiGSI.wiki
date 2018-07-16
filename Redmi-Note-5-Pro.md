@@ -16,8 +16,11 @@
 
 * SIM / Mobile Data / ingoing voice calls / outgoing voice calls
 > Dual SIM working fine (Used a 4G and a 3G sim).
+
 > Incoming calls and SMS working on both sims.
+
 > No outgoing calls using VoLTE sims.
+
 > Dual 4G VolTE working, i.e. can use two 4G (VoLTE also) sims at once but no outgoing calls as mentioned above.
 
 * VoLTE
