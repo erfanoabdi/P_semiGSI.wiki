@@ -11,10 +11,13 @@ Official Treble does **not** work, you will need to use the Treble implementatio
 * Speaker / Microphone
 > Working
 
+* Wifi
+> Working
+
 * Bluetooth
 > Working (file transfer and audio tested)
 
-* Wifi
+* NFC
 > Working
 
 * SIM / Mobile Data / ingoing voice calls / outgoing voice calls
