@@ -62,6 +62,9 @@ While the 5T does have official treble support from the OEM, as of right now, th
 
 ***
 
+## Workarounds
+> Alert Slider: https://play.google.com/store/apps/details?id=com.seveilith.alertslider
+
 
 ## Tested By:
 * Name - Version - Date
