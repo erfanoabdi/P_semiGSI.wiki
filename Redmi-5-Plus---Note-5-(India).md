@@ -1,4 +1,4 @@
-# [Redmi 5 Plus] - [vince]
+# [Redmi 5 Plus / Note % (India)] - [vince]
 
 ## Hardware Support
 
