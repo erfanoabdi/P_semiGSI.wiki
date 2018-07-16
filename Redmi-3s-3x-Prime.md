@@ -24,7 +24,7 @@
 > Perfect
 
 * 3.5mm audio jack
-> To be tested
+> Perfect, Tested with Mad Catz Kama on Youtube
 
 ***
 ## Working Tested Vendors
