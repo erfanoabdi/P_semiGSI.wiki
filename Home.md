@@ -11,7 +11,7 @@ Devices where someone has claimed to have successfully booted a version of P sem
 |Device Name|Codename|Support from OEM|Partition Style|Architecture|
 |:-:|:-:|:-:|:-:|:-:|
 |[OnePlus 5T](https://github.com/erfanoabdi/P_semiGSI/wiki/OnePlus-5T)|dumpling|✓*|A|arm64|
-|[[Xiaomi Redmi Note 5 / Note 5 Pro (India)]]|whyred|✓|A|arm64|
+|[[Xiaomi Redmi Note 5 / Note 5 Pro (India)]](https://github.com/erfanoabdi/P_semiGSI/wiki/Redmi-Note-5-Pro)|whyred|✓|A|arm64|
 |[[Zuk Z2 Plus and Z2 Pro]]|z2_plus and z2_row||A|arm64|
 |[[Redmi Note 4]]|mido||A|arm64|
 |[[LG V30]]|joan||A|arm64|
