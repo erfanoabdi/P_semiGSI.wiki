@@ -1,0 +1,54 @@
+# Redmi Note 5 Pro - whyred
+
+## Hardware Support
+
+* Camera:
+> broken doesn't work
+
+* Speaker / Microphone
+> Both work perfectly fine
+
+* Bluetooth
+> Pairs and connects, haven't tested with a Bluetooth headset yet.
+
+* Wifi
+> Wifi works fine, no issues
+
+* SIM / Mobile Data / ingoing voice calls / outgoing voice calls
+> Dual SIM working fine (Used a 4G and a 3G sim).
+> Incoming calls and SMS working on both sims.
+> No outgoing calls using VoLTE sims.
+> Dual 4G VolTE working, i.e. can use two 4G (VoLTE also) sims at once but no outgoing calls as mentioned above.
+
+* VoLTE
+> Partial VoLTE support, incoming calls and messages are fine, outgoing sms also fine but no outgoing calls (the dialler closes).
+
+* Fingerprint Reader
+> Works fine, doesn't forget fingerprint after multiple reboots. A small glitch is that the fingerprint scanner if tapped after unlocking the screen will register the tap as if the screen is touched.
+
+* 3.5mm audio jack
+> Working fine
+
+***
+## Working Tested Vendors
+
+Booted on mokee
+
+***
+## Additional Installation Notes
+
+none as of now
+
+***
+## Additional Notes
+
+> Double Tap to Wake (DT2W) doesn't work
+> 
+
+***
+
+
+## Tested By:
+* @shashankm28 - P-DP3-sGSI - 2018/07/15
+
+Template created by @zguithues
