@@ -1,0 +1,66 @@
+# OnePlus 5 - cheeseburger
+
+# Notes on Official Treble implementation
+Official Treble does **not** work, you will need to use the Treble implementation by MoKee.
+
+## Hardware Support
+
+* Camera
+> Working
+
+* Speaker / Microphone
+> Working
+
+* Bluetooth
+> Working (file transfer and audio tested)
+
+* Wifi
+> Working
+
+* SIM / Mobile Data / ingoing voice calls / outgoing voice calls
+> Working
+
+> in-call audio fix needed.
+
+> SMS working with no issues.
+
+* VoLTE
+> Go away
+
+* Fingerprint Reader
+> Working without issues.
+
+* 3.5mm audio jack / USB Audio
+> Working
+
+OTG
+
+> Working
+
+***
+## Working Tested Vendors
+
+> MoKee
+
+***
+## Additional Installation Notes
+
+[If you are stuck, read this post for step-by-step installation.](https://forum.xda-developers.com/showpost.php?p=77078240&postcount=14)
+
+***
+## Known Bugs
+
+> MTP isn't working. Use TWRP as a workaround.
+
+> ADB (+ high CPU usage; TURN OFF ADB IN DEVELOPER SETTINGS)
+
+***
+## Additional information
+The ROM was super stuttery with the stock kernel. Shameless plug for my own kernel.
+https://github.com/timocapa/rfk-treble-zips/raw/master/test/RenderFlash-Treble-P.zip
+
+## Tested By:
+* Name - Version - Date
+> Timo- P-DP3-sGSI - 2018/07/16
+
+Template created by @zguithues
