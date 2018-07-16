@@ -28,7 +28,7 @@ Official Treble does **not** work, you will need to use the Treble implementatio
 > Go away
 
 * Fingerprint Reader
-> Working without issues.
+> Working
 
 * 3.5mm audio jack / USB Audio
 > Working
