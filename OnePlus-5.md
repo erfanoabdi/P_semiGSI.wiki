@@ -33,6 +33,9 @@ Official Treble does **not** work, you will need to use the Treble implementatio
 * Fingerprint Reader
 > Working
 
+* GPS
+> Working
+
 * 3.5mm audio jack / USB Audio
 > Working
 
