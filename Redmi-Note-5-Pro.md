@@ -3,7 +3,7 @@
 ## Hardware Support
 
 * Camera:
-> broken doesn't work
+> broken doesn't work, flashlight also not working
 
 * Speaker / Microphone
 > Both work perfectly fine
