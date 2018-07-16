@@ -37,7 +37,7 @@
 ***
 ## Additional Installation Notes
 
-Nothing.
+You **MUST** to format data to decrypt it, or it'll be reboot loop
 
 ***
 ## Additional Notes
