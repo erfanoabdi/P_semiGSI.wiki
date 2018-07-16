@@ -3,7 +3,7 @@
 ## Hardware Support
 
 * Camera:
-> opencam works
+> GCAM and Open Cam work. No portrait mode though
 
 * Speaker / Microphone
 > Works perfectly fine. (Requires incall2.zip to fix incall audio)
@@ -41,6 +41,7 @@ Install lagfix to fix lag after installing GMS
 
 ***
 ## Additional Notes
+MTP doesn't work even with the current workaround
 
 ***
 
