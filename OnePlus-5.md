@@ -19,6 +19,7 @@ Official Treble does **not** work, you will need to use the Treble implementatio
 
 * NFC
 > Working
+
 > Tested Google Pay - Working
 
 * SIM / Mobile Data / ingoing voice calls / outgoing voice calls
