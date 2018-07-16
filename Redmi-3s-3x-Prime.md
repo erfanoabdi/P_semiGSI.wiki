@@ -1,0 +1,48 @@
+# [Redmi 3s/3x/Prime] - [land]
+
+## Hardware Support
+
+* Camera:
+> C2API is broken. OpenCamera has been tested to work fine
+
+* Speaker / Microphone
+> Works perfectly fine. (Requires incall2.zip to fix incall audio)
+
+* Bluetooth
+> Perfect
+
+* Wifi
+> Perfect, Dirty flash may cause incorrect mac
+
+* SIM / Mobile Data / ingoing voice calls / outgoing voice calls
+> Jio 4G's outgoing is not working, Jio 4G voice app doesn't seem to work. Data support requires manual APN adding for LTE
+
+* VoLTE
+> Partial, Incoming calls are working
+
+* Fingerprint Reader
+> Perfect
+
+* 3.5mm audio jack
+> To be tested
+
+***
+## Working Tested Vendors
+
+Tested on LineageOS 15.1 by TeamReloaded
+
+***
+## Additional Installation Notes
+
+Install incall2.zip to fix incall audio
+
+***
+## Additional Notes
+
+***
+
+
+## Tested By:
+* rupansh - Device Specifics - 14/7/18 - 16/7/18 (DD/MM/YY)
+
+Template created by @zguithues
