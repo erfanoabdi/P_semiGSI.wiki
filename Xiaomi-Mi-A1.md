@@ -1,0 +1,54 @@
+# [Xiaomi Mi A1] - [tissot]
+
+## Hardware Support
+
+* Camera:
+> Not working, black screen in camera and "Error taking photo"
+
+* Speaker / Microphone
+> Working
+
+* Bluetooth
+> Not working, doesn't turn on
+
+* Wi-Fi
+> Working
+
+* SIM / Mobile Data / ingoing voice calls / outgoing voice calls
+> All Working, does not need incall sound fix
+
+* VoLTE
+> Untested
+
+* Fingerprint Reader
+> Working on FPC, untested on Goodix
+
+* 3.5mm audio jack
+> Working
+
+***
+## Working Tested Vendors
+
+[20180705 vendor image](https://www.androidfilehost.com/?fid=5862345805528040887) by ghpranav
+
+***
+## Additional Installation Notes
+
+Flash [this unofficial A/B port](https://khronodragon.com/pxdp3_arm64_ab_ALPHA.img.zip) instead of the official A only one.
+
+SELinux must be set to **permissive** via Tissot Manager in CosmicDan's TWRP.
+
+The 3rd post GSI zip is not required for the A/B port, and will not do anything.
+
+***
+## Additional Notes
+
+_Stable._
+
+
+***
+
+## Tested By:
+* kdrag0n - pxdp3_arm64_ab_ALPHA.img.zip - 2018/07/15 [Initial test]
+
+Template created by @zguithues
