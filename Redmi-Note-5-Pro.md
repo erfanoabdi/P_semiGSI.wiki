@@ -5,6 +5,9 @@
 * Camera:
 > broken doesn't work, flashlight also not working
 
+* Double Tap to Wake (DT2W):
+> Working, but check the fix below in the additional installation notes.
+
 * Speaker / Microphone
 > Both work perfectly fine
 
