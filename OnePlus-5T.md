@@ -16,7 +16,7 @@ While the 5T does have official treble support from the OEM, as of right now, th
 > Working with no issues.
 
 * Bluetooth
-> Only connection as been tested so far with no issues.
+> Working with no issues (including Audio).
 
 * Wifi
 > Working with no issues.
