@@ -62,6 +62,9 @@ OTG
 The ROM was super stuttery with the stock kernel. Shameless plug for my own kernel.
 https://github.com/timocapa/rfk-treble-zips/raw/master/test/RenderFlash-Treble-P.zip
 
+## Workarounds
+> Alert Slider: https://play.google.com/store/apps/details?id=com.seveilith.alertslider
+
 ## Tested By:
 * Name - Version - Date
 > Timo- P-DP3-sGSI - 2018/07/16
