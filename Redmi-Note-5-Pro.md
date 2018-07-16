@@ -40,13 +40,16 @@ Booted on mokee
 ***
 ## Additional Installation Notes
 
-none as of now
+Rooted using Magisk-v16.6(1662).zip Link https://t.me/PsemiGSI/18656
 
 ***
 ## Additional Notes
 
 > Double Tap to Wake (DT2W) doesn't work
-> 
+
+> (Gesture) Lift to check phone doesn't work
+
+> (Gesture) Swipe fingerprint for notifications doesn't work
 
 ***
 
