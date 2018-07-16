@@ -1,7 +1,7 @@
 # OnePlus 5 - cheeseburger
 
 # Notes on Official Treble implementation
-Official Treble does **not** work, you will need to use the Treble implementation by MoKee.
+Official Treble does **not** work, you will need to use the Treble implementation by MoKee. You must be decrypted.
 
 ## Hardware Support
 
