@@ -60,8 +60,6 @@ While the 5T does have official treble support from the OEM, as of right now, th
 
 > ADB is detected but when doing "adb devices", it will stay on the "connected" status so you can't issue any adb commands via PC.
 
-> Fingerprint not even detected, no option to enrol in security settings.
-
 ***
 
 ## Workarounds
