@@ -26,8 +26,8 @@
 * 3.5mm audio jack
 > Working
 
-* Play service
-> As soon as the screen comes up, it becomes a black screen with a huge Rack.
+* Vibration
+> Working fine as intended
 
 ***
 ## Working Tested Vendors
