@@ -51,7 +51,9 @@ Booted on mokee(recommended)
 
 > To enable Double Tap to Wake, in the following location,
 "/sys/devices/soc/c175000.i2c/i2c-1/1-0020/input/input2/wake_gesture"
-open the file wake_gesture and change the value to 1.
+open the file wake_gesture and change the value to 1 it resets to 0 after reboot.
+
+> Or type this on terminal: echo 1 > /sys/devices/soc/c175000.i2c/i2c-1/1-0020/input/input2/wake_gesture
 
 ***
 ## Additional Notes
