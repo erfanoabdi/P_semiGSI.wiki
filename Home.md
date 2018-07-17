@@ -29,4 +29,4 @@ Devices where someone has claimed to have successfully booted a version of P sem
 |[[Xiaomi Mi 5]]|gemini||A|arm64
 |[[Xiaomi Mi A1]]|tissot||A/B (unofficial)|arm64|
 |[[Xiaomi Mi 5s]]|capricon||A|arm64
-|[[Xiaomi Mi Mix 2]]|chiron|A (unofficial)|arm64
+|[[Xiaomi Mi Mix 2]]|chiron||A (unofficial)|arm64
