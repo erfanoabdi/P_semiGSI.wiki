@@ -32,6 +32,8 @@
 * Fingerprint Reader
 > Works fine with fpc scanner but not goodix, doesn't forget fingerprint after multiple reboots. A small glitch is that the fingerprint scanner if tapped after unlocking the screen will register the tap as if the screen is touched.
 
+* GPS
+>Seems to work fine tested with GPS test app and it does register 3D fix.
 
 * 3.5mm audio jack
 > Working fine
