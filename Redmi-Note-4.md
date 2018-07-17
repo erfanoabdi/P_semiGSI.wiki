@@ -3,7 +3,7 @@
 ## Hardware Support
 
 * Camera:
-> Fully working
+> Working
 
 * Speaker / Microphone
 > Working
@@ -18,7 +18,7 @@
 > All Working, needs [incall sound fix](https://www.androidfilehost.com/?fid=5862345805528048703)
 
 * VoLTE
-> same as other devices Not Working
+> Not Working
 
 * Fingerprint Reader
 > Not working or deleted after reboot on FPC variants
@@ -27,7 +27,7 @@
 > Working
 
 * Vibration
-> Working fine as intended
+> Working
 
 ***
 ## Working Tested Vendors
