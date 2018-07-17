@@ -26,6 +26,9 @@
 * 3.5mm audio jack
 > Working
 
+* Play service
+> The screen will appear, but it will be black and black with a degree of inability to use it.
+
 ***
 ## Working Tested Vendors
 
