@@ -42,7 +42,7 @@
 ## Working Tested Vendors
 
 Booted on mokee(recommended)
-Download link:-https://drive.google.com/uc?id=1BgbpfX23uQk3lj0GwDaEWYiisuvd1e6C&export=download
+> Download link:-https://drive.google.com/uc?id=1BgbpfX23uQk3lj0GwDaEWYiisuvd1e6C&export=download
 
 ***
 ## Additional Installation Notes
