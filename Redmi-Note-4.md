@@ -32,7 +32,7 @@
 ***
 ## Working Tested Vendors
 
-_All vendor images available_
+> All vendor images available
 
 ***
 ## Additional Installation Notes
@@ -46,7 +46,7 @@ _All vendor images available_
 ***
 ## Additional Notes
 
-Partially stable
+>The build is pretty stable but if you encounter any bugs, please upload logcat to the telegram group [P semi-GSI](https://t.me/PsemiGSI)
 
 ***
 
