@@ -39,7 +39,7 @@
 
 > _If you experience any issues with calls, mount system and vendor then flash [incall2.zip](https://www.androidfilehost.com/?fid=5862345805528048703)_
 
->If you experience any lag, flash p-lag-fix.zip
+>If you experience any lag, flash [p-lag-fix.zip](https://www.androidfilehost.com/?fid=5862345805528050645)
 
 >If you experience any FC on Google apps because of GMS, install this [gmscore](https://tinyurl.com/gmscor)
 
