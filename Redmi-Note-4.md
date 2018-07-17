@@ -27,7 +27,7 @@
 > Working
 
 * Play service
-> The screen will appear, but it will be black and black with a degree of inability to use it.
+> As soon as the screen comes up, it becomes a black screen with a huge Rack.
 
 ***
 ## Working Tested Vendors
