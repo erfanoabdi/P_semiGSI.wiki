@@ -42,7 +42,7 @@ _mount system and vendor then flash [incall2.zip](https://www.androidfilehost.co
 ***
 ## Additional Notes
 
-_Pretty Stable._
+Slightly unstable
 
 
 ***
