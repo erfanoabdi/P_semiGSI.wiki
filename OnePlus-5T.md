@@ -33,6 +33,7 @@ While the 5T does have official treble support from the OEM, as of right now, th
 
 * Fingerprint Reader
 > Not even detected, no option to enrol fingerprints.
+
 > FIX: rename fingerprint.goodix.so in /vendor/lib64/hw to fingerprint.qcom.so and reboot!
 
 * 3.5mm audio jack / USB Audio
