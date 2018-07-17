@@ -3,7 +3,7 @@
 ## Hardware Support
 
 * Camera:
-> broken doesn't work, flashlight also not working
+> Both rear and front cameras works fine along with auto flash sync and the native flashlight toggle works as well.
 
 * Double Tap to Wake (DT2W):
 > Working, but check the fix below in the additional installation notes.
@@ -30,7 +30,8 @@
 > Partial VoLTE support, incoming calls and messages are fine, outgoing sms also fine but no outgoing calls (the dialler closes).
 
 * Fingerprint Reader
-> Works fine, doesn't forget fingerprint after multiple reboots. A small glitch is that the fingerprint scanner if tapped after unlocking the screen will register the tap as if the screen is touched.
+> Works fine with fpc scanner but not goodix, doesn't forget fingerprint after multiple reboots. A small glitch is that the fingerprint scanner if tapped after unlocking the screen will register the tap as if the screen is touched.
+
 
 * 3.5mm audio jack
 > Working fine
@@ -38,7 +39,7 @@
 ***
 ## Working Tested Vendors
 
-Booted on mokee
+Booted on mokee(recommended)
 
 ***
 ## Additional Installation Notes
@@ -61,5 +62,6 @@ open the file wake_gesture and change the value to 1.
 
 ## Tested By:
 * @shashankm28 - P-DP3-sGSI - 2018/07/15
+* @faiyazsheth - P-DP3-sGSI - 2018/07/17
 
 Template created by @zguithues
