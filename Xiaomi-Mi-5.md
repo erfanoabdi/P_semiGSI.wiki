@@ -37,7 +37,7 @@
 ***
 ## Additional Installation Notes
 
-You **MUST** to format data to decrypt it, or it'll be reboot loop
+You **MUST** to format data to decrypt it, or it'll be reboot loop, if you still get reboot loop, [check this thread](https://forum.xda-developers.com/mi-5/how-to/how-to-install-android-p-treble-project-t3817148/)
 
 ***
 ## Additional Notes
