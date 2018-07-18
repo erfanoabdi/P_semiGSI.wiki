@@ -53,5 +53,6 @@ _Stable._
 
 ## Tested By:
 * kdrag0n - pxdp3_arm64_ab_ALPHA.img.zip - 2018/07/15 [Initial test]
+* joeyhuab - provided full installation instructions - 2018/07/18 [2nd day of usage]
 
 Template created by @zguithues
