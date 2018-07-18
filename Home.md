@@ -24,6 +24,7 @@ Devices where someone has claimed to have successfully booted a version of P sem
 |[[Redmi 3s/3x/Prime]]|land||A|arm64
 |[[Xiaomi Mi 6]]|sagit||A|arm64
 |[[Moto G5]]|cedric||A|arm64
+|[[Moto G5 Plus]]|potter||A|arm64
 |[[Moto Z Play]]|addison||A|arm64
 |[[Xiaomi Mi 5s]]|capricorn||A|arm64
 |[[Xiaomi Mi 5]]|gemini||A|arm64
