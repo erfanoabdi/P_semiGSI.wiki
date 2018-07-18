@@ -30,7 +30,7 @@
 > Partial VoLTE support, incoming calls and messages are fine, outgoing sms also fine but no outgoing calls (the dialler closes).
 
 * Fingerprint Reader
-> Works fine with fpc scanner but not goodix, doesn't forget fingerprint after multiple reboots. A small glitch is that the fingerprint scanner if tapped after unlocking the screen will register the tap as if the screen is touched.
+> Works fine with fpc scanner but not goodix, doesn't forget fingerprint after multiple reboots. A small glitch is that the fingerprint scanner if tapped after unlocking the screen will register the tap as if the screen is touched.(fix for glitch is below in notes)
 
 * GPS
 > Seems to work fine tested with GPS test app and it does register 3D fix.
