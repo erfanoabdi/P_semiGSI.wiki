@@ -47,7 +47,7 @@ _For more detailed instructions about installation visit https://forum.xda-devel
 ***
 ## Additional Notes
 
-_Stable and Usable._
+_Stable and Usable (though fp gestures dont work)._
 
 ***
 
