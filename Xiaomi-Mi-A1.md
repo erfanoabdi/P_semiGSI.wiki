@@ -33,6 +33,8 @@
 ## Working Tested Vendors
 
 [20180705 vendor image](https://www.androidfilehost.com/?fid=5862345805528040887) by ghpranav
+[20180708 vendor image](https://sourceforge.net/projects/resurrectionremix-oreo/files/tissot/treble-aio/RR-O-v6.1.0-20180708-Boot-Vendor-images/) by Ressurection Remix Treble
+
 
 ***
 ## Additional Installation Notes
@@ -42,6 +44,8 @@ Flash [this unofficial A/B port](https://khronodragon.com/pxdp3_arm64_ab_ALPHA.i
 SELinux must be set to **permissive** via Tissot Manager in CosmicDan's TWRP.
 
 The 3rd post GSI zip is not required for the A/B port, and will not do anything.
+
+clean flash or else it will have fc's
 
 ***
 ## Additional Notes
@@ -54,5 +58,6 @@ _Stable._
 ## Tested By:
 * kdrag0n - pxdp3_arm64_ab_ALPHA.img.zip - 2018/07/15 [Initial test]
 * joeyhuab - provided full installation instructions - 2018/07/18 [2nd day of usage]
+* byron641 - beta tester and trying to fix bugs - 2018/07/2018 [testing]
 
 Template created by @zguithues
