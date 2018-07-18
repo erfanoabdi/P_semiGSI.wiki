@@ -33,6 +33,7 @@
 ## Working Tested Vendors
 
 [20180705 vendor image](https://www.androidfilehost.com/?fid=5862345805528040887) by ghpranav
+
 [20180708 vendor image](https://sourceforge.net/projects/resurrectionremix-oreo/files/tissot/treble-aio/RR-O-v6.1.0-20180708-Boot-Vendor-images/) by Ressurection Remix Treble
 
 
