@@ -1,5 +1,8 @@
 # [Xiaomi Mi A1] - [tissot]
 
+## Installation instructions
+> Visit [this XDA post](https://forum.xda-developers.com/showpost.php?p=77102523&postcount=319) for the full instructions as well as several minor fixes and screenshots
+
 ## Hardware Support
 
 * Camera:
