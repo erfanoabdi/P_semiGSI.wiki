@@ -33,7 +33,10 @@
 > Works fine with fpc scanner but not goodix, doesn't forget fingerprint after multiple reboots. A small glitch is that the fingerprint scanner if tapped after unlocking the screen will register the tap as if the screen is touched.
 
 * GPS
->Seems to work fine tested with GPS test app and it does register 3D fix.
+> Seems to work fine tested with GPS test app and it does register 3D fix.
+
+* IR Sensor
+> Working fine. Tested to control TV and AC.
 
 * 3.5mm audio jack
 > Working fine
@@ -55,6 +58,8 @@ open the file wake_gesture and change the value to 1 it resets to 0 after reboot
 
 > Or type this on terminal: echo 1 > /sys/devices/soc/c175000.i2c/i2c-1/1-0020/input/input2/wake_gesture
 
+> To get rid off of FP glitch when screen on crate dummy files named as uinput-fpc.kl & uinput-goodix.kl at /vendor/usr/keylayout/
+
 ***
 ## Additional Notes
 
@@ -67,6 +72,6 @@ open the file wake_gesture and change the value to 1 it resets to 0 after reboot
 
 ## Tested By:
 * @shashankm28 - P-DP3-sGSI - 2018/07/15
-* @faiyazsheth - P-DP3-sGSI - 2018/07/17
+* @faiyazsheth - P-DP3-sGSI - 2018/07/18
 
 Template created by @zguithues
