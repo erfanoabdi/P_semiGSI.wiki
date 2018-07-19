@@ -24,7 +24,7 @@
 > Untested
 
 * Fingerprint Reader
-> Working on FPC, being fixed on Goodix
+> Working
 
 * 3.5mm audio jack
 > Working
@@ -58,7 +58,7 @@ _Stable._
 
 ## Tested By:
 * kdrag0n - pxdp3_arm64_ab_ALPHA.img.zip - 2018/07/15 [Initial test]
-* joeyhuab - provided full installation instructions - 2018/07/18 [2nd day of usage]
+* joeyhuab - provided full installation instructions - 2018/07/19 [3rd day of usage, helped fix Bluetooth, Fingerprint on Goodix]
 * byron641 - beta tester and trying to fix bugs - 2018/07/2018 [testing]
 
 Template created by @zguithues
