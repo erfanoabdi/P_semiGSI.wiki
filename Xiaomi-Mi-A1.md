@@ -5,8 +5,8 @@
 
 ## Hardware Support
 
-* Camera:
-> Not working, black screen in camera and "Error taking photo"
+* Camera / Flashlight:
+> Working
 
 * Speaker / Microphone
 > Working
