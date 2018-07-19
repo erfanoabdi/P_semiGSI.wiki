@@ -95,7 +95,9 @@ Install incall2.zip in order to hear the other person clearly.
 
 ***
 ## Known Bugs
-Not found any
+> Opening Bluetooth is disabling wifi
+
+> (Gesture) Swipe fingerprint for notifications doesn't work
 ***
 
 ## Tested By:
