@@ -3,7 +3,7 @@
 ## Installation instructions
 > Visit [this XDA thread](https://forum.xda-developers.com/mi-a1/how-to/guide-install-android-p-dp3-mi-a1-t3817937) for the full instructions on how to install as well as several minor fixes and screenshots.
 
-## Hardware Support
+## Hardware Support (as of July 19)
 
 * Camera / Flashlight:
 > Working
@@ -12,7 +12,7 @@
 > Working
 
 * Bluetooth
-> Not working, doesn't turn on
+> Working
 
 * Wi-Fi
 > Working
@@ -24,7 +24,7 @@
 > Untested
 
 * Fingerprint Reader
-> Working on FPC, untested on Goodix
+> Working on FPC, being fixed on Goodix
 
 * 3.5mm audio jack
 > Working
