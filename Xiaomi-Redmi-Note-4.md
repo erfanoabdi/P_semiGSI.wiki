@@ -5,13 +5,16 @@
 * Camera:
 > Working
 
+* Sensors
+> All working
+
 * Speaker / Microphone
 > Working
 
 * Bluetooth
-> Turns on, but not detected by other devices
+> Working
 
-* Wifi
+* WiFi
 > Working
 
 * SIM / Mobile Data / ingoing voice calls / outgoing voice calls
@@ -21,12 +24,15 @@
 > Not Working
 
 * Fingerprint Reader
-> Not working or deleted after reboot on FPC variants
+> Working but deleted on reboot on FPC variant
 
 * 3.5mm audio jack
 > Working
 
 * Vibration
+> Working
+
+* USB OTG
 > Working
 
 ***
