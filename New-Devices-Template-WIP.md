@@ -1,35 +1,35 @@
-# [DEVICE NAME] - [Model Name/Info]
+# [Xiaomi Mi5X] - [tiffany/Info]
 
 ## Hardware Support
 
 * Camera:
-> info about camera support/workarounds
+> Doesn't work
 
 * Speaker / Microphone
-> info about Speaker & Microphone support/workarounds
+> working
 
 * Bluetooth
-> info about Bluetooth support/workarounds
+> Can't search others
 
 * Wifi
-> info about Wifi support/workarounds
+> Working
 
 * SIM / Mobile Data / ingoing voice calls / outgoing voice calls
-> info about SIM / Mobile Data / Voice support/workarounds
+> All working. 
 
 * VoLTE
-> info about VoLTE support
+> Not to test.
 
 * Fingerprint Reader
-> info about Fingerprint Reader support
+> Can't find finger print hardware
 
 * 3.5mm audio jack
-> info about 3.5mm audio jack support
+> Working
 
 ***
 ## Working Tested Vendors
 
-_tested and booted with Lineage and mokee vendor_
+_tested and booted by aex vendor.
 
 ***
 ## Additional Installation Notes
@@ -39,13 +39,13 @@ _anyhing More Needed_
 ***
 ## Additional Notes
 
-_Put any additional info/notes regarding treble support for this device._
+YouTube app always loading can't display anything
 
 
 ***
 
 
 ## Tested By:
-* Name - Device Specifics - Date
+* Ken - Device Specifics - July 19 2018
 
 Template created by @zguithues
