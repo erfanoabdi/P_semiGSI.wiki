@@ -58,6 +58,8 @@
 >
 >The file `/data/system/users/0/fingerprint-settings.xml` holds reference for each finger in the FP database. This file is for some reason removed every time the phone is rebooted. Deleting the FP database `/data/system/users/0/fpdata/user.db` and rebooting will allow you to set up fingerprints again, until you reboot. This is a temporary solution until the problem can be solved.
 
+>Double tap to wake works with the AOSCP vendor.
+
 >The build is pretty stable but if you encounter any bugs, please upload logcat to the telegram group [P semi-GSI](https://t.me/PsemiGSI)
 
 ***
