@@ -72,6 +72,6 @@ https://github.com/timocapa/rfk-treble-zips/raw/master/test/RenderFlash-Treble-P
 
 ## Tested By:
 * Name - Version - Date
-> Timo- P-DP3-sGSI - 2018/07/16
+> Timo- P-DP4-sGSI - 2018/07/16
 
 Template created by @zguithues
