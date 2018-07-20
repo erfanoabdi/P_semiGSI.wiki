@@ -49,6 +49,8 @@
 
 >If you experience any FC on Google apps because of GMS, install this [gmscore](https://tinyurl.com/gmscor)
 
+>For gesture-based Ambient display, flash [the Xiaomi Doze.](https://drive.google.com/open?id=1-Oy_YuGiby_1W7PrFUT0TgLBAjUk3nXE)
+
 ***
 ## Additional Notes
 
