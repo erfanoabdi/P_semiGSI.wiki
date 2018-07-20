@@ -12,7 +12,7 @@
 > Working
 
 * Bluetooth
-> Working
+> partially functioning
 
 * Wi-Fi
 > Working
@@ -46,12 +46,12 @@ SELinux must be set to **permissive** via Tissot Manager in CosmicDan's TWRP.
 
 The 3rd post GSI zip is not required for the A/B port, and will not do anything.
 
-clean flash or else it will have fc's
+Clean flash or else it will have fc's
 
 ***
 ## Additional Notes
 
-_Stable._
+_More Stable._
 
 
 ***
@@ -59,6 +59,6 @@ _Stable._
 ## Tested By:
 * kdrag0n - pxdp3_arm64_ab_ALPHA.img.zip - 2018/07/15 [Initial test]
 * joeyhuab - provided full installation instructions - 2018/07/19 [3rd day of usage, helped fix Bluetooth, Fingerprint on Goodix]
-* byron641 - beta tester and trying to fix bugs - 2018/07/2018 [testing]
+* byron641 - beta tester and trying to fix bugs - 19/07/2018 [testing beta_2]
 
 Template created by @zguithues
