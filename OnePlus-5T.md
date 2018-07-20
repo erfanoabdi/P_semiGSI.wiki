@@ -16,7 +16,9 @@ While the 5T does have official treble support from the OEM, as of right now, th
 > Working with no issues.
 
 * Bluetooth
-> Working with no issues (including Audio).
+> [**DP3**] Working with no issues (including Audio).
+
+> [**DP4**] Possible connection issues.
 
 * NFC
 > Working with no issues (including G Pay if you have Magisk installed)
@@ -71,6 +73,8 @@ While the 5T does have official treble support from the OEM, as of right now, th
 
 ## Tested By:
 * Name - Version - Date
+> ZeroInfinity - P-DP4-sGSI - 2018/07/20
+
 > ZeroInfinity - P-DP3-sGSI - 2018/07/15
 
 Template created by @zguithues
