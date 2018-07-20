@@ -3,10 +3,10 @@
 ## Installation instructions
 > Visit [this XDA thread](https://forum.xda-developers.com/mi-a1/how-to/guide-install-android-p-dp3-mi-a1-t3817937) for the full instructions on how to install as well as several minor fixes and screenshots.
 
-## Hardware Support (as of July 19)
+## Hardware Support (as of July 20)
 
 * Camera / Flashlight:
-> Working
+> Working, Gcam FC in settings, panorama, lens blur on DP4
 
 * Speaker / Microphone
 > Working
