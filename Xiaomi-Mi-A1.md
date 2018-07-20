@@ -12,16 +12,16 @@
 > Working
 
 * Bluetooth
-> partially functioning
+> Working, Wi-Fi sometimes drops out when BT is on
 
 * Wi-Fi
 > Working
 
 * SIM / Mobile Data / ingoing voice calls / outgoing voice calls
-> All Working, does not need incall sound fix
+> Working, does not need incall sound fix
 
 * VoLTE
-> Untested
+> Not working
 
 * Fingerprint Reader
 > Working
@@ -32,9 +32,8 @@
 ***
 ## Working Tested Vendors
 
-[20180705 vendor image](https://www.androidfilehost.com/?fid=5862345805528040887) by ghpranav
-
-[20180708 vendor image](https://sourceforge.net/projects/resurrectionremix-oreo/files/tissot/treble-aio/RR-O-v6.1.0-20180708-Boot-Vendor-images/) by Ressurection Remix Treble
+ - [20180705 vendor image](https://www.androidfilehost.com/?fid=5862345805528040887) by ghpranav
+ - [20180708 vendor image](https://sourceforge.net/projects/resurrectionremix-oreo/files/tissot/treble-aio/RR-O-v6.1.0-20180708-Boot-Vendor-images/) by Mountaser Halak (Resurrection Remix)
 
 
 ***
@@ -51,13 +50,12 @@ Clean flash or else it will have fc's
 ***
 ## Additional Notes
 
-_More Stable._
-
+Stable, very smooth.
 
 ***
 
 ## Tested By:
-* kdrag0n - pxdp3_arm64_ab_ALPHA.img.zip - 2018/07/15 [Initial test]
+* kdrag0n - pxdp3_arm64_ab_ALPHA.img.zip - 2018/07/15 [Initial test, fixed camera]
 * joeyhuab - provided full installation instructions - 2018/07/19 [3rd day of usage, helped fix Bluetooth, Fingerprint on Goodix]
 * byron641 - beta tester and trying to fix bugs - 19/07/2018 [testing beta_2]
 
