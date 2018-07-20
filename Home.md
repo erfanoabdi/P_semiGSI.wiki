@@ -24,7 +24,7 @@ Devices where someone has claimed to have successfully booted a version of P sem
 |[Redmi 5 Plus / Note 5 (India)](https://github.com/erfanoabdi/P_semiGSI/wiki/Redmi-5-Plus---Note-5-(India))|vince||A|arm64|
 |[[Xiaomi Mi 5]]|gemini||A|arm64
 |[[Xiaomi Mi 5s]]|capricorn||A|arm64
-|[[Xiaomi Mi 5s Plus]]|natrium|A|arm64
+|[[Xiaomi Mi 5s Plus]]|natrium||A|arm64
 |[[Xiaomi Mi 6]]|sagit||A|arm64
 |[[Xiaomi Mi Mix 2]]|chiron||A (unofficial)|arm64
 |[[Xiaomi Mi A1]]|tissot||A/B (unofficial)|arm64|
