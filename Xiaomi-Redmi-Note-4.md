@@ -63,4 +63,6 @@
 ***
 
 ## Tested By:
+* xezrunner - P-DP4-sGSI - 2018/07/20
+* xezrunner - P-DP3-sGSI - 2018/07/18
 * LilBlinx - P-DP3-sGSI - 2018/07/19 [Initial test]
