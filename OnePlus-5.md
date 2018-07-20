@@ -25,8 +25,6 @@ Official Treble does **not** work, you will need to use the Treble implementatio
 * SIM / Mobile Data / ingoing voice calls / outgoing voice calls
 > Working
 
-> in-call audio fix needed.
-
 > SMS working with no issues.
 
 * VoLTE
