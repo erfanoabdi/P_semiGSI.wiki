@@ -16,9 +16,7 @@ While the 5T does have official treble support from the OEM, as of right now, th
 > Working with no issues.
 
 * Bluetooth
-> [**DP3**] Working with no issues (including Audio).
-
-> [**DP4**] Possible connection issues.
+> Working with no issues (including Audio).
 
 * NFC
 > Working with no issues (including G Pay if you have Magisk installed)
