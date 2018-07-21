@@ -3,7 +3,7 @@
 ## Hardware Support
 
 * Camera:
-> Working
+> Partially Working in dp4. In the google camera onlulg photo and video mode are working, and the front camera doesn't work in some apps like Instagram. You can flash a camera fix to fix all these bugs. Find it in the telegram group: https://t.me/PsemiGSI
 
 * Sensors
 > All working
@@ -12,10 +12,10 @@
 > Working
 
 * Bluetooth
-> Working
+> Working, but the icon is missing in the status bar. It only shows up if a device is paired.
 
 * WiFi
-> Working
+> Partially Working: If you enable Bluetooth while the wifi is on, the wifi will be disabled until you reboot.
 
 * SIM / Mobile Data / ingoing voice calls / outgoing voice calls
 > All Working, optionally flash [incall sound fix](https://www.androidfilehost.com/?fid=5862345805528048703)
