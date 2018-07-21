@@ -70,8 +70,6 @@ While the 5T does have official treble support from the OEM, as of right now, th
 ## Workarounds
 > [**Alert Slider**](https://play.google.com/store/apps/details?id=com.seveilith.alertslider)
 
-> [**Swipe FP Down for Notifications**](https://play.google.com/store/apps/details?id=com.ztc1997.fingerprint2sleep): Map single touch to toggle notifications in the app.
-
 > **Fingerprint Scanner Fix:** rename fingerprint.goodix.so in /vendor/lib64/hw to fingerprint.qcom.so and reboot!
 
 > **ADB Fix:** Add `sys.usb.ffs.aio_compat=1` to /vendor/build.prop and reboot!
