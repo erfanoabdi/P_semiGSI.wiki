@@ -3,7 +3,7 @@
 ## Hardware Support
 
 * Camera:
-> Partially Working in dp4. In the google camera onlulg photo and video mode are working, and the front camera doesn't work in some apps like Instagram. You can flash a camera fix to fix all these bugs. Find it in the telegram group: https://t.me/PsemiGSI
+> Partially Working in dp4. In the google camera only photo and video mode are working, and the front camera doesn't work in some apps like Instagram. You can flash a camera fix to fix all these bugs. Find it in the telegram group: https://t.me/PsemiGSI
 
 * Sensors
 > All working
@@ -68,3 +68,4 @@
 * xezrunner - P-DP4-sGSI - 2018/07/20
 * xezrunner - P-DP3-sGSI - 2018/07/18
 * LilBlinx - P-DP3-sGSI - 2018/07/19 [Initial test]
+* xalexis - P-DP4-sGSI - 2018/07/21
