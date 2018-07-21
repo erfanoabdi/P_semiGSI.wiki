@@ -3,7 +3,9 @@
 ## Hardware Support
 
 * Camera:
-> Fully working in DP3. Partially Working in DP4. In the Google Cmaera only photo and video mode are working, and the front camera doesn't work in some apps like Instagram. You can flash a camera fix to fix all these bugs. Find it in the [P Semi GSI Group](https://t.me/PsemiGSI), search for **patch to fix front camera dp4.zip**
+> Fully working in DP3. 
+
+>Partially Working in DP4. In the Google Cmaera only photo and video mode are working, and the front camera doesn't work in some apps like Instagram. You can flash a camera fix to fix all these bugs. Find it in the [P Semi GSI Group](https://t.me/PsemiGSI), search for **patch to fix front camera dp4.zip**
 
 * Sensors
 > All working
