@@ -56,7 +56,7 @@ OTG
 ***
 ## Known Bugs
 
-> MTP isn't working. Use TWRP as a workaround.
+> MTP isn't working. See fix in the workarounds section below.
 
 > ADB (+ high CPU usage; TURN OFF ADB IN DEVELOPER SETTINGS)
 
@@ -69,6 +69,8 @@ https://github.com/timocapa/rfk-treble-zips/raw/master/test/RenderFlash-Treble-P
 > Alert Slider: https://play.google.com/store/apps/details?id=com.seveilith.alertslider
 
 > **ADB Fix:** Add `sys.usb.ffs.aio_compat=1` to /vendor/build.prop and reboot!
+
+> **MTP Fix:** Join the official telegram group and type `#mtpfix` in the chat. Flash the zip over and reboot.
 
 ## Tested By:
 * Name - Version - Date
