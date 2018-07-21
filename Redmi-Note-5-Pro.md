@@ -20,17 +20,15 @@
 * SIM / Mobile Data / ingoing voice calls / outgoing voice calls
 > Dual SIM working fine (Used a 4G and a 3G sim).
 
-> Incoming calls and SMS working on both sims.
+> Incoming calls, Outgoing calls and SMS working on both sims.
 
-> No outgoing calls using VoLTE sims.
-
-> Dual 4G VolTE working, i.e. can use two 4G (VoLTE also) sims at once but no outgoing calls as mentioned above.
+> Dual 4G VolTE working, i.e. can use two 4G (VoLTE also) sims at once.
 
 * VoLTE
-> Partial VoLTE support, incoming calls and messages are fine, outgoing sms also fine but no outgoing calls (the dialler closes).
+> Full VoLTE support.
 
 * Fingerprint Reader
-> Works fine with fpc scanner but not goodix, doesn't forget fingerprint after multiple reboots. A small glitch is that the fingerprint scanner if tapped after unlocking the screen will register the tap as if the screen is touched.(fix for glitch is below in notes)
+> Works fine with fpc scanner but not goodix, doesn't forget fingerprint after multiple reboots.
 
 * GPS
 > Seems to work fine tested with GPS test app and it does register 3D fix.
@@ -44,8 +42,8 @@
 ***
 ## Working Tested Vendors
 
-Booted on mokee(recommended)
-> Download link:-https://drive.google.com/uc?id=1BgbpfX23uQk3lj0GwDaEWYiisuvd1e6C&export=download
+Booted on Patched vendor zip by Vasishath & Shahan Mik3(recommended)
+> Download link:- https://forum.xda-developers.com/showpost.php?p=77129591&postcount=101
 
 ***
 ## Additional Installation Notes
