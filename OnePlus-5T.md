@@ -39,7 +39,7 @@ While the 5T does have official treble support from the OEM, as of right now, th
 * Fingerprint Reader
 > Not even detected, no option to enrol fingerprints.
 
-> FIX: rename fingerprint.goodix.so in /vendor/lib64/hw to fingerprint.qcom.so and reboot!
+> See Workarounds at the bottom of this page for the fix.
 
 * 3.5mm audio jack / USB Audio
 > Working but no HiRes API support.
@@ -68,7 +68,11 @@ While the 5T does have official treble support from the OEM, as of right now, th
 ***
 
 ## Workarounds
-> Alert Slider: https://play.google.com/store/apps/details?id=com.seveilith.alertslider
+> **Alert Slider:** https://play.google.com/store/apps/details?id=com.seveilith.alertslider
+
+> **Fingerprint Scanner Fix:** rename fingerprint.goodix.so in /vendor/lib64/hw to fingerprint.qcom.so and reboot!
+
+> **ADB Fix:** Add `sys.usb.ffs.aio_compat=1` to /vendor/build.prop and reboot!
 
 
 ## Tested By:
