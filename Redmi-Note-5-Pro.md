@@ -42,7 +42,7 @@
 ***
 ## Working Tested Vendors
 
-Booted on Patched vendor zip by Vasishath & Shahan Mik3(recommended)
+Booted on Patched vendor zip by Vasishath & Shahan Mik3 (recommended)
 > Download link:- https://forum.xda-developers.com/showpost.php?p=77129591&postcount=101
 
 ***
@@ -55,8 +55,6 @@ Booted on Patched vendor zip by Vasishath & Shahan Mik3(recommended)
 open the file wake_gesture and change the value to 1 it resets to 0 after reboot.
 
 > Or type this on terminal: echo 1 > /sys/devices/soc/c175000.i2c/i2c-1/1-0020/input/input2/wake_gesture
-
-> To get rid off of FP glitch when screen on crate dummy files named as uinput-fpc.kl & uinput-goodix.kl at /vendor/usr/keylayout/
 
 ***
 ## Additional Notes
