@@ -18,7 +18,7 @@
 > Working
 
 * SIM / Mobile Data / ingoing voice calls / outgoing voice calls
-> All Working, needs [incall sound fix](https://www.androidfilehost.com/?fid=5862345805528048703)
+> All Working, optionally flash [incall sound fix](https://www.androidfilehost.com/?fid=5862345805528048703)
 
 * VoLTE
 > Not Working
