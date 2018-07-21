@@ -68,6 +68,8 @@ https://github.com/timocapa/rfk-treble-zips/raw/master/test/RenderFlash-Treble-P
 ## Workarounds
 > Alert Slider: https://play.google.com/store/apps/details?id=com.seveilith.alertslider
 
+> **ADB Fix:** Add `sys.usb.ffs.aio_compat=1` to /vendor/build.prop and reboot!
+
 ## Tested By:
 * Name - Version - Date
 > Timo- P-DP4-sGSI - 2018/07/20
