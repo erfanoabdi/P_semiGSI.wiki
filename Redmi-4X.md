@@ -20,7 +20,7 @@
 > Working
 
 * VoLTE
-> Working partially ( no outgoing calls only incoming calls working )
+> Not tested (My sim does not support LTE connection)
 
 * Fingerprint
 > Working 
@@ -43,14 +43,13 @@
 ***
 ## Known Bugs
 
-> Opening Bluetooth is disabling wifi
-
 > (Gesture) Swipe fingerprint for notifications doesn't work
+
 ***
 
 ## Tested By:
 * Name - Version - Date
-> q0khan - P-DP3-sGSI - 2018/07/16
+> q0khan - P-DP4-sGSI - 2018/07/22
 
 
 # Booted using LineageOS 15.1 treble .
