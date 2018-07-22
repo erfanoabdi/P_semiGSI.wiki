@@ -20,7 +20,7 @@
 > Working
 
 * VoLTE
-> Not tested (My sim does not support LTE connection)
+> Working partially ( no outgoing calls only incoming calls working )
 
 * Fingerprint
 > Working 
@@ -73,7 +73,7 @@
 > Working
 
 * VoLTE
-> Not tested (My carrier doesn't have VoLTE)
+> Partially working ( only incoming calls work not outgoing )
 
 * Fingerprint
 > Working 
