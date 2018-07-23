@@ -54,7 +54,7 @@ _None_
 
 _Treble is still not avaible to the general public because camera didnt work. Camera now works on the common vendor, but because wifi doesnt work on it, it needs to be fixed before release_
 _wifi works now on treble. will be released soon_
-_FUSE somehow cant mount sdcard, so a lot of stuff is broken. SDCardFS will be tested, and should work hopefully_
+Sdcard works now
 
 
 ***
