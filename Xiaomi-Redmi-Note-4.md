@@ -23,7 +23,7 @@
 > All Working, if you experience issues with voice calls, flash [incall sound fix](https://www.androidfilehost.com/?fid=5862345805528048703)
 
 * VoLTE
-> Not Working
+> Working for some users after flashing this [fix.zip ](https://www.androidfilehost.com/?fid=5862345805528056566)
 
 * Fingerprint Reader
 > Working but saved fingerprint is deleted on reboot on FPC variant. Temporary solution is explained below in Additional Notes
