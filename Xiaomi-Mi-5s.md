@@ -42,7 +42,9 @@ After flashing https://androidfilehost.com/?w=files&flid=252993 I installed http
 ## Additional Installation Notes
 
 Install incall2.zip to fix incall audio
+
 Install lagfix to fix lag after installing GMS
+
 P DP4 don't need incall2.zip to fix incall audio
 
 ***
