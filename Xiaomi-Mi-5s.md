@@ -7,6 +7,7 @@
 
 * Speaker / Microphone
 > Works perfectly fine. (Requires incall2.zip to fix incall audio)
+
 > Works perfect without incall2.zip in P DP4
 
 * Bluetooth
@@ -23,7 +24,9 @@
 
 * Fingerprint Reader
 > Perfect
+
 > Works good after flashing FP fix
+
 > Perfect
 
 * 3.5mm audio jack
