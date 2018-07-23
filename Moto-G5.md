@@ -31,6 +31,7 @@
 > Fingerprint doesnt work because somehow android.hardware.biometrics.fingerprint@1.0 is missing
 > Probably will work if the P gsi is flashed again (?)
 > Needs to be tested on the new postgsi zips which should fix this
+
 > FIX: Take android.hardware.biometrics.fingerprint@2.1.so from 8.1 system/lib and place it into vendor/lib fingerprint will work then , this is needed because on p only the 64bit variant is included and our fingerprint hals/blobs are 32bit
 
 * 3.5mm audio jack
