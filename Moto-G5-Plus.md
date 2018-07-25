@@ -9,10 +9,10 @@
 > Works without any workaround
 
 * Bluetooth
-> Can not search for other devices
+> Working
 
 * Wifi
-> Not Working (will be fixed soon with a kernel update)
+> Working
 
 * SIM / Mobile Data / ingoing voice calls / outgoing voice calls
 > All working. 
