@@ -12,6 +12,10 @@ While the 5T does have official treble support from the OEM, as of right now, th
 
 > Front camera working on OOS Camera, but it is NOT working on GCam.
 
+> Front cam fix for GCam by saying `#frontcamfix` in the official telegram group.
+
+> GCam settings fix by saying `#gcamsettingsfix` in the official telegram group.
+
 * Speaker / Microphone
 > Working with no issues.
 
@@ -32,12 +36,10 @@ While the 5T does have official treble support from the OEM, as of right now, th
 > SMS working with no issues.
 
 * VoLTE
-> Not working.
+> Not working, as expected, don't ask for a fix.
 
 * Fingerprint Reader
-> Not even detected, no option to enrol fingerprints.
-
-> See Workarounds at the bottom of this page for the fix.
+> Working, swipe down notification gesture isn't but that's a bug on all the GSIs on the 5T.
 
 * 3.5mm audio jack / USB Audio
 > Working but no HiRes API support.
@@ -59,24 +61,17 @@ While the 5T does have official treble support from the OEM, as of right now, th
 ***
 ## Known Bugs
 
-> MTP isn't working, see below for fix.
-
-> ADB is detected but when doing "adb devices", it will stay on the "connected" status so you can't issue any adb commands via PC.
+> None at all!
 
 ***
 
 ## Workarounds
 > [**Alert Slider**](https://play.google.com/store/apps/details?id=com.seveilith.alertslider)
 
-> **Fingerprint Scanner Fix:** rename fingerprint.goodix.so in /vendor/lib64/hw to fingerprint.qcom.so and reboot!
-
-> **ADB Fix:** Add `sys.usb.ffs.aio_compat=1` to /vendor/build.prop and reboot!
-
-> **MTP Fix:** Join the official telegram group and type `#mtpfix` in the chat. Flash the zip over and reboot.
-
-
 ## Tested By:
 * Name - Version - Date
+> ZeroInfinity - P-DP5-sGSI - 2018/07/25
+
 > ZeroInfinity - P-DP4-sGSI - 2018/07/20
 
 > ZeroInfinity - P-DP3-sGSI - 2018/07/15
