@@ -15,8 +15,8 @@ Devices where someone has claimed to have successfully booted a version of P sem
 |[[Moto G5]]|cedric||A|arm64
 |[[Moto G5 Plus]]|potter||A|arm64
 |[[Moto Z Play]]|addison||A|arm64
-|[OnePlus 5T](https://github.com/erfanoabdi/P_semiGSI/wiki/OnePlus-5T)|dumpling|✓*|A|arm64|
-|[OnePlus 5](https://github.com/erfanoabdi/P_semiGSI/wiki/OnePlus-5)|cheeseburger|✓*|A|arm64|
+|[[OnePlus 5T]]|dumpling|✓*|A|arm64|
+|[[OnePlus 5]]|cheeseburger|✓*|A|arm64|
 |[[Xiaomi Mi 5]]|gemini||A|arm64
 |[[Xiaomi Mi 5s]]|capricorn||A|arm64
 |[[Xiaomi Mi 5s Plus]]|natrium||A|arm64
@@ -29,6 +29,6 @@ Devices where someone has claimed to have successfully booted a version of P sem
 |[[Xiaomi Redmi 4A]]|rolex||A|arm64
 |[[Xiaomi Redmi 5]]|rosy||A|arm64
 |[[Xiaomi Redmi Note 4]]|mido||A|arm64|
-|[Xiaomi Redmi 5 Plus / Note 5 (India)](https://github.com/erfanoabdi/P_semiGSI/wiki/Redmi-5-Plus---Note-5-(India))|vince||A|arm64|
-|[Xiaomi Redmi Note 5 / Note 5 Pro (India)](https://github.com/erfanoabdi/P_semiGSI/wiki/Redmi-Note-5-Pro)|whyred|✓|A|arm64|
+|[Xiaomi Redmi 5 Plus / Note 5 (India)]|vince||A|arm64|
+|[Xiaomi Redmi Note 5 / Note 5 Pro (India)]|whyred|✓|A|arm64|
 |[[Zuk Z2 Plus and Z2 Pro]]|z2_plus and z2_row||A|arm64|
