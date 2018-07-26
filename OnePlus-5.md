@@ -65,6 +65,8 @@ OTG
 The ROM was super stuttery with the stock kernel. Shameless plug for my own kernel.
 https://github.com/timocapa/rfk-treble-zips/raw/master/test/RenderFlash-Treble-P-1.3.zip
 
+> For a more updated version, see here: https://t.me/treskmodupdates
+
 ## Workarounds
 > Alert Slider: https://play.google.com/store/apps/details?id=com.seveilith.alertslider
 
