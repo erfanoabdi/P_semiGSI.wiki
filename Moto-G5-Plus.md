@@ -29,10 +29,7 @@
 ***
 ## Working Tested Vendors
 
-> Tested with Henrique's MIUI Vendor , Lineage vendor boots but powers off automatically after boot again and again.
-
-> DP4 is not supported as of now , it does not boot with  MIUI vendor and with Lineage vendor it powers off automatically again and again.
-
+> Lineage OS Treble build by Anshuman
 ***
 ## Additional Installation Notes
 
@@ -41,17 +38,12 @@
 ***
 ## Additional Notes
 
-YouTube app always loading can't display anything. Brightness bar is not working, brightness is always high. Check below for workaround.
-
-***
-## Workarounds
-
-> **Brightness:** To reduce brightness to approx 10-20% ,use kernel adiutor , and turn on backlight dimmer from "screen" section. Slide the brightness bar and brightness will become low. You have to disable it again to use full brightness.
+YouTube app always loading can't display anything.
 
 ***
 
 
 ## Tested By:
-> Shiv - P-DP3-sGSI - 2018/07/25
+> Shiv - P-DP5-sGSI - 2018/07/26
 
 Template created by @zguithues
