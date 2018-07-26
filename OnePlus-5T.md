@@ -54,6 +54,11 @@ While the 5T does have official treble support from the OEM, as of right now, th
 > Mokee ROM
 
 ***
+## Custom kernel
+
+> See here: https://t.me/treskmodupdates
+
+***
 ## Additional Installation Notes
 
 [If you are stuck, read this post for step-by-step installation.](https://forum.xda-developers.com/showpost.php?p=77078240&postcount=14)
@@ -64,7 +69,6 @@ While the 5T does have official treble support from the OEM, as of right now, th
 > None at all!
 
 ***
-
 ## Workarounds
 > [**Alert Slider**](https://play.google.com/store/apps/details?id=com.seveilith.alertslider)
 
