@@ -22,6 +22,8 @@
 * VoLTE
 > Not tested (My sim does not support LTE connection)
 
+> [**Workaround for volte here**](https://www.youtube.com/watch?v=azznPaEmG-s&feature=youtu.be)
+
 * Fingerprint
 > Working 
 
@@ -73,6 +75,8 @@
 
 * VoLTE
 > Partially working ( only incoming calls work not outgoing )
+
+> [**Workaround for volte here**](https://www.youtube.com/watch?v=azznPaEmG-s&feature=youtu.be)
 
 * Fingerprint
 > Working 
