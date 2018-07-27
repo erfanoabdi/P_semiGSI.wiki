@@ -1,4 +1,8 @@
 # Xioami Redmi 4x - Santoni
+**#Android P DP 5**
+
+* volte fix
+> [Workaround for volte here](https://www.youtube.com/watch?v=azznPaEmG-s&feature=youtu.be)
 
 # Booted using LuisROM Resurrection Remix 6.1.0 treble .
 
