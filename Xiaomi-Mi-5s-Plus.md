@@ -3,7 +3,7 @@
 ## Hardware Support
 
 * Camera:
-> Not working
+> Working on Google Camera V4.4.020.163412804
 
 * Speaker / Microphone
 > Working
@@ -34,10 +34,11 @@
 ***
 ## Additional Installation Notes
 
-Flash [this zip](https://forum.xda-developers.com/showpost.php?p=77082807&postcount=55) if your device won't boot.
 Flash the lag fix zip if your device is laggy.
+https://drive.google.com/file/d/1EuLr7sJe5pFbltk3fet9XUuuHCTZF0WB/view
 
 ***
 
 ## Tested By:
 * hacker1024 - July 20 2018
+* Rinbili -July 27 2018
