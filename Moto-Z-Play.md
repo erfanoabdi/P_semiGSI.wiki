@@ -3,7 +3,7 @@
 ## Hardware Support
 
 * Camera:
-> Need workaround under libmoto_gpu_maper.so
+> Need some shim about libc.so(libc is crashing, also we need to remove all blobs from motorola.hardware.camera and similar, and moto mod camera blobs)
 
 * Speaker / Microphone
 > working with no issues.
@@ -51,5 +51,6 @@ None for the moment
 
 ## Tested By:
 * klozz jesus (TeamMEX) @klozz - P-DP3-sGSI - 2018/07/14
+* klozz jesus (TeamMEX) @klozz - P-DP5-sGSI - 2018/07/27
 
 Template created by @zguithues
