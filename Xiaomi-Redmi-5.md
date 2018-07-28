@@ -29,22 +29,21 @@
 ***
 ## Working Tested Vendors
 
-> Los 15.1 by Juanan - **UNDER BETA TESTING DUE TO BUGS!**
+> Los 15.1 30/06/2018 by Juanan - **UNDER BETA TESTING DUE TO BUGS!**
 
 ***
 ## Additional Installation Notes
 
-> Contact @SDi134 on telegram for install instructions!
+> For installation instructions send a pm via this link :-https://t.me/Mad_boy_mad
 
 ***
 ## Additional Notes
-
-
+The installation steps of this GSI is same as others. Just to boot the GSI you need to do few force reboot.
 
 ***
 
 
 ## Tested By:
 * @SDi134 - DP4 - 2018/25/07
-
+* @SDi134 - DP5 - 2018/29/07
 Template created by @zguithues
