@@ -3,7 +3,7 @@
 ## Installation instructions
 > Visit [this XDA thread](https://forum.xda-developers.com/mi-a1/how-to/guide-install-android-p-dp3-mi-a1-t3817937) for the full instructions on how to install as well as several minor fixes and screenshots.
 
-## Hardware Support (as of July 20)
+## Hardware Support (as of July 28)
 
 * Camera / Flashlight:
 > Working, Gcam FC in settings, panorama, lens blur on DP4
@@ -21,7 +21,7 @@
 > Working, does not need incall sound fix
 
 * VoLTE
-> Not working
+> Working
 
 * Fingerprint Reader
 > Working
@@ -56,7 +56,7 @@ Stable, very smooth.
 
 ## Tested By:
 * kdrag0n - pxdp3_arm64_ab_ALPHA.img.zip - 2018/07/15 [Initial test, fixed camera]
-* joeyhuab - provided full installation instructions - 2018/07/19 [3rd day of usage, helped fix Bluetooth, Fingerprint on Goodix]
+* joeyhuab - provided full installation instructions - 2018/07/19 [Helped fix Bluetooth, Fingerprint, VoLTE]
 * byron641 - beta tester and trying to fix bugs - 19/07/2018 [testing beta_2]
 
 Template created by @zguithues
