@@ -18,7 +18,7 @@
 > All working. 
 
 * VoLTE
-> Not Working
+> Working
 
 * Fingerprint Reader
 > Working (needs fp fix zip)
