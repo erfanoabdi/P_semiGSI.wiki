@@ -44,6 +44,6 @@ The installation steps of this GSI is same as others. Just to boot the GSI you n
 
 
 ## Tested By:
-* @SDi134 - DP4 - 2018/25/07
-* @SDi134 - DP5 - 2018/29/07
+* SHREEJOY DASH - DP4 - 2018/25/07
+* SHREEJOY DASH - DP5 - 2018/29/07
 Template created by @zguithues
