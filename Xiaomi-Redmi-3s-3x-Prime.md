@@ -18,7 +18,7 @@
 > Jio 4G's outgoing is not working, Jio 4G voice app doesn't seem to work. Data support requires manual APN adding for LTE
 
 * VoLTE
-> Partial, Incoming calls are working
+> working
 
 * Fingerprint Reader
 > Perfect
@@ -34,15 +34,17 @@ Tested on LineageOS 15.1 by TeamReloaded
 ***
 ## Additional Installation Notes
 
-Install incall2.zip to fix incall audio
+flash voltefix.zip after flashing the post zips 1,2,3 
+For gcam setting for close flash gcamfix
 
 ***
 ## Additional Notes
-
+Only Sim resets after reboot 
 ***
 
 
 ## Tested By:
 * rupansh - land - 16/7/18 (DD/MM/YY)
+* D3kardShaw - land -29/07/18 (DD/MM/YY)
 
 Template created by @zguithues
