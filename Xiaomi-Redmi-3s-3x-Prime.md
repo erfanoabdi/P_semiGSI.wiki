@@ -3,7 +3,7 @@
 ## Hardware Support
 
 * Camera:
-> C2API can be fixed by setting persist.camera.HAL3.enabled=1 (or something similar) in /vendor/build.prop. OpenCamera has been tested to work fine
+> working
 
 * Speaker / Microphone
 > Works perfectly fine.
