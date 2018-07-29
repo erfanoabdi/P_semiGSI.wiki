@@ -34,7 +34,17 @@ While the 5T does have official treble support from the OEM, as of right now, th
 > SMS working with no issues.
 
 * VoLTE
-> Not working, as expected, don't ask for a fix.
+> There is a VERY UNSTABLE fix (originally intended for mido) which makes VoLTE work for the 5 and 5T. HOWEVER, it makes the overall ROM unstable. If you complain in the official P GSI telegram group, we will laugh at you. **PLEASE MAKE A BACKUP OF YOUR SYSTEM AND VENDOR IMAGE IN TWRP BEFORE PROCEEDING!!!**
+
+> This is where it gets confusing, the source of this was by `shaanu` on XDA, who posted a youtube video about the fix here: https://www.youtube.com/watch?v=Hmy_p-D8Z5c (gdrive zip for the fix in the description)
+
+> The zip says it is a fix from mido, so if anyone can find the original source for this, I would greatly appreciate it and will be providing the proper credits for this fix asap.
+
+> `@jelousdogs` and `@gpoverkill` on telegram has **confirmed that the fix is working on their OP5T and OP5 devices.** They have confirmed that quite a few bugs will occur (such as FCs) when flashing, but VoLTE is working with outgoing calls.
+
+> Right now, you have to choose between ROM stability or VoLTE.
+
+> Again, if you come to us saying something else gets bugged with this fix, we will laugh at you and most likely warn/ban you from the telegram group.
 
 * Fingerprint Reader
 > Working, swipe down notification gesture isn't but that's a bug on all the GSIs on the 5T.
