@@ -11,6 +11,8 @@ Devices where someone has claimed to have successfully booted a version of P sem
 |Device Name|Codename|Treble Support from OEM|Partition Style|Architecture|
 |:-:|:-:|:-:|:-:|:-:|
 |[[Lenovo P2]]|kuntao||A|arm64
+|[[LeEco Le Max2]]|x2||A|arm64|
+|[[LeEco Le Pro3]]|zl0/zl1||A|arm64|
 |[[LG V30]]|joan||A|arm64|
 |[[Moto G5]]|cedric||A|arm64
 |[[Moto G5 Plus]]|potter||A|arm64
