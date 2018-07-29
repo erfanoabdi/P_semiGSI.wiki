@@ -12,9 +12,7 @@ While the 5T does have official treble support from the OEM, as of right now, th
 
 > Front camera working on OOS Camera, but it is NOT working on GCam.
 
-> Front cam fix for GCam by saying `#frontcamfix` in the official telegram group.
-
-> GCam settings fix by saying `#gcamsettingsfix` in the official telegram group.
+> Front cam fix and settings force close fix for GCam here: https://gist.github.com/ZeroInfinityXDA/ad7fed1f2f6e6b0e257cea4a87586fdd
 
 * Speaker / Microphone
 > Working with no issues.
