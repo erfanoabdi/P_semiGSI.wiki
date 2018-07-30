@@ -5,7 +5,11 @@
 * Camera:
 > Fully working in DP3. 
 
->Partially working in DP4: the settings option in Google Camera force closes the app. The front camera doesn't work in some apps like Instagram or Messenger. You can flash a camera fix to fix all these bugs. Find it in the [P Semi GSI Group](https://t.me/PsemiGSI), search for **patch to fix front camera dp4.zip**
+>Partially working in DP4: the settings option in Google Camera force closes the app.
+>
+>The front camera doesn't work in some apps like Instagram or Messenger.
+>
+>You can flash a camera fix to fix all these bugs. Find it in the [P Semi GSI Group](https://t.me/PsemiGSI), search for **patch to fix front camera dp4.zip**
 
 * Sensors
 > All working
