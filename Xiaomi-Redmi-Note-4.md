@@ -62,6 +62,8 @@
 >
 >The file `/data/system/users/0/fingerprint-settings.xml` holds reference for each finger in the fingerprint database. This file is for some reason removed every time the phone is rebooted. Deleting the fingerprint database `/data/system/users/0/fpdata/user.db` and rebooting will allow you to set up fingerprints again, until you reboot. This is a temporary solution until the problem is solved.
 
+>The device can take up to 2 or more seconds to wake up on some occasions. This can be improved upon by using a custom kernel, such as [ElectraBlue (Treble)](https://forum.xda-developers.com/redmi-note-4/xiaomi-redmi-note-4-snapdragon-roms-kernels-recoveries--other-development/kernel-electrablue-kernel-redmi-note-4-t3655651).
+
 >The build is pretty stable but if you encounter any bugs, please upload logcat to the telegram group [P semi-GSI](https://t.me/PsemiGSI)
 
 ***
