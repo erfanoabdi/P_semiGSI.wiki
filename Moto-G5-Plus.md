@@ -3,7 +3,7 @@
 ## Hardware Support
 
 * Camera:
-> Doesn't work
+> Fixed with our fix zip
 
 * Speaker / Microphone
 > Works without any workaround
@@ -47,5 +47,6 @@ YouTube app always loading can't display anything.
 > Shiv - P-DP5-sGSI - 2018/07/28
 
 > Shiv - P-DP5-sGSI - 2018/07/26
+> Martichou - P-DP5-sGSI - 2018/07/30 (camera)
 
 Template created by @zguithues
