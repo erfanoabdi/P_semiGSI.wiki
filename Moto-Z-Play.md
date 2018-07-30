@@ -3,7 +3,7 @@
 ## Hardware Support
 
 * Camera:
-> Need some shim about libc.so(libc is crashing, also we need to remove all blobs from motorola.hardware.camera and similar, and moto mod camera blobs)
+> Need some shim about libc.so(libc is crashing, also we need to remove all blobs from motorola.hardware.camera and similar, and moto mod camera blobs). Both cameras work if persist.camera.HAL3.enabled is set to 1 in /system/build.prop
 
 * Speaker / Microphone
 > working with no issues.
