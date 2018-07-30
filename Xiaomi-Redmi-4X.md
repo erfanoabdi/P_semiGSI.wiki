@@ -1,41 +1,41 @@
-# Xioami Redmi 4x - Santoni
-**#Android P DP 5**
+# [Redmi 4X] - [santoni]
+## Android P DP 5
 
-* volte fix
-> [Workaround for volte here](https://www.youtube.com/watch?v=azznPaEmG-s&feature=youtu.be)
+* VoLTE fix
+> [Workaround for VoLTE here](https://www.youtube.com/watch?v=azznPaEmG-s&feature=youtu.be)
 
 # Booted using LuisROM Resurrection Remix 6.1.0 treble .
 
 ## Hardware Support
 
 * Camera:
-> Working .
+> Working
 
 * Speaker / Microphone
-> Working .
+> Working
 
 * Bluetooth
-> Working .
+> Working
 
 * Wifi
-> Working .
+> Working
 
 * SIM / Mobile Data / ingoing voice calls / outgoing voice calls
 > Working
 
 * VoLTE
-> Not tested (My sim does not support LTE connection)
-
-> [**Workaround for volte here**](https://www.youtube.com/watch?v=azznPaEmG-s&feature=youtu.be)
+> Not tested
+>
+> [**Workaround for VoLTE here**](https://www.youtube.com/watch?v=azznPaEmG-s&feature=youtu.be)
 
 * Fingerprint
 > Working 
 
 * 3.5mm audio jack
-> Working .
+> Working
 
 * Vibration
-> Working . 
+> Working 
 ***
 ## Working Tested Vendors
 
@@ -63,33 +63,33 @@
 ## Hardware Support
 
 * Camera:
-> Working .
+> Working
 
 * Speaker / Microphone
-> Working .
+> Working
 
 * Bluetooth
-> Working .
+> Working
 
-* Wifi
-> Working .
+* WiFi
+> Working
 
-* SIM / Mobile Data / ingoing voice calls / outgoing voice calls
+* SIM / Mobile Data / incoming voice calls / outgoing voice calls
 > Working
 
 * VoLTE
-> Partially working ( only incoming calls work not outgoing )
+> Partially working (only incoming calls work)
 
-> [**Workaround for volte here**](https://www.youtube.com/watch?v=azznPaEmG-s&feature=youtu.be)
+> [**Workaround for VoLTE here**](https://www.youtube.com/watch?v=azznPaEmG-s&feature=youtu.be)
 
 * Fingerprint
 > Working 
 
 * 3.5mm audio jack
-> Working .
+> Working
 
 * Vibration
-> Working, except hardware navigation buttons . 
+> Working
 ***
 ## Working Tested Vendors
 
@@ -102,13 +102,11 @@ Install incall2.zip in order to hear the other person clearly.
 
 ***
 ## Known Bugs
-> Opening Bluetooth is disabling wifi
+> Turning on Bluetooth disables WiFi.
 
-> (Gesture) Swipe fingerprint for notifications doesn't work
+> Swipe fingerprint for notifications gesture doesn't work.
 ***
 
 ## Tested By:
 * Name - Version - Date
 > miklos_akos - P-DP_sGSI3 - 2018/07/18
-
-Template created by @zguithues
