@@ -30,7 +30,7 @@
 > Working for some users after flashing this [fix.zip ](https://www.androidfilehost.com/?fid=5862345805528056566)
 
 * Fingerprint Reader
-> Working but saved fingerprint is deleted on every reboot. Temporary solution is explained below in Additional Notes.
+> Working but saved fingerprints are deleted on every reboot. Temporary solution is explained below in Additional Notes.
 
 * 3.5mm audio jack
 > Working
