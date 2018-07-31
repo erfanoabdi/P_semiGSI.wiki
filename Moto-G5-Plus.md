@@ -44,9 +44,11 @@ Flashlight toggle in status bar is grayed out sometimes, it will work sometime a
 
 
 ## Tested By:
+> Martichou - P-DP5-sGSI - 2018/07/30 (camera)
+
 > Shiv - P-DP5-sGSI - 2018/07/28
 
 > Shiv - P-DP5-sGSI - 2018/07/26
-> Martichou - P-DP5-sGSI - 2018/07/30 (camera)
+
 
 Template created by @zguithues
