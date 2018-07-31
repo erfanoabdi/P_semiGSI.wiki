@@ -38,7 +38,7 @@
 ***
 ## Additional Notes
 
-YouTube app always loading can't display anything.
+Flashlight toggle in status bar is grayed out sometimes, it will work sometime and sometimes not. DO a reboot and check again.
 
 ***
 
