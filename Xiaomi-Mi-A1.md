@@ -3,6 +3,9 @@
 ## Installation instructions
 > Visit [this XDA thread](https://forum.xda-developers.com/mi-a1/how-to/guide-install-android-p-dp3-mi-a1-t3817937) for the full instructions on how to install as well as several minor fixes and screenshots.
 
+## Notes
+> Please visit [this gist](https://gist.github.com/joeyhuab/8fe7d671fd8a1746396a7508ab3) first before reporting further bugs in the [Telegram channel](https://t.me/tissotpsemigsi).
+
 ## Hardware Support (as of July 28)
 
 * Camera / Flashlight:
