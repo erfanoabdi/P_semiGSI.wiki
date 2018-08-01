@@ -1,7 +1,10 @@
 # OnePlus 5T - dumpling
 
 # Notes on Official Treble implementation
-While the 5T does have official treble support from the OEM, as of right now, the official treble implementation is NOT supported. It is mandatory for you to install the latest Mokee ROM nightly from their official website before flashing this GSI. DECRYPTION IS A MUST IN ORDER TO GET THIS BOOTING ON THIS DEVICE!!!
+While the 5T does have official treble support from the OEM, as of right now, the official treble implementation is NOT supported. It is mandatory for you to install the latest Mokee ROM nightly from their official website before flashing this GSI.
+
+# Encryption
+It has recently occurred to me that, according to `@gpoverkill`, that formatting data is NOT necessary at all. You just need to remove the lock screen PIN/password/pattern (i.e set lock to swipe or no lock) for the encryption to reset to default password. This should be done BEFORE flashing Mokee. You still need to flash the noverity zip after flashing Mokee.
 
 ## Hardware Support
 
