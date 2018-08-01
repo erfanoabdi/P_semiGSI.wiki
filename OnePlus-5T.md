@@ -17,7 +17,7 @@ It has recently occurred to me that, according to `@gpoverkill`, that formatting
 
 > Front cam fix and settings force close fix for GCam here: https://gist.github.com/ZeroInfinityXDA/ad7fed1f2f6e6b0e257cea4a87586fdd
 
-> Add `persist.camera.HAL3.enabled=true` to your vendor build.prop so apps with their own camera implementation can work.
+> Add `persist.camera.HAL3.enabled=true` to your vendor build.prop so apps with their own camera implementation can work. **WARNING: THIS WILL BREAK YOUR DEDICATED CAMERA APPS!!!**
 
 * Speaker / Microphone
 > Working with no issues.
