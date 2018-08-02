@@ -46,11 +46,12 @@ _Cedric POST-sGSI needs to be flashed to fix fingerprint, and camera._
 
 _SDCardFS is needed for sdcard to be mounted on P. Comes enabled by default on cedric kernel_
 
-_DP4 and DP5 dont boot because of changes on surfaceflinger and related libs_
+_DP4 and DP5 work now_
 
 ***
 
 ## Tested By:
 * Pedro Kalil
+* J0SH1X (Aljoshua Hell)
 
 Template created by @zguithues
