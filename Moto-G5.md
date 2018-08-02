@@ -34,7 +34,7 @@
 ## Working Tested Vendors
 
 _tested and booted on lineage soham vendor_
-_booted and working on the common vendor_
+_; booted and working on the common vendor_
 
 ***
 ## Additional Installation Notes
