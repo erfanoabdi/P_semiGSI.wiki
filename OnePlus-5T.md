@@ -79,11 +79,13 @@ It has recently occurred to me that, according to `@gpoverkill`, that formatting
 ***
 ## Known Bugs
 
-> None at all!
+> None
 
 ***
 ## Workarounds
 > [**Alert Slider**](https://play.google.com/store/apps/details?id=com.seveilith.alertslider)
+
+> To set up Voice Match, you need to set your system language to English. Then you can switch it back and still use voice match.
 
 ## Tested By:
 * Name - Version - Date
