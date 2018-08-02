@@ -21,7 +21,7 @@
 > working
 
 * Fingerprint Reader
-> Perfect
+> Perfect (Though it is treated as an HID device)
 
 * 3.5mm audio jack
 > Perfect, Tested with Mad Catz Kama on Youtube
