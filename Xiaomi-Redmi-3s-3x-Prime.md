@@ -39,6 +39,7 @@ For gcam setting force close flash gcamfix
 
 ***
 ## Additional Notes
+After flashing voltefix.zip NAV bar disappeare
 Only Sim resets after reboot 
 ***
 
