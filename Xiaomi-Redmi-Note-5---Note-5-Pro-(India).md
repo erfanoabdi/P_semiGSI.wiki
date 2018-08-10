@@ -56,12 +56,14 @@ open the file wake_gesture and change the value to 1 it resets to 0 after reboot
 
 > Or type this on terminal: echo 1 > /sys/devices/soc/c175000.i2c/i2c-1/1-0020/input/input2/wake_gesture
 
+> Or flash the following file to enable the feature permanently even after reboot, https://tg-go.noyes.in/i/BQADBQADRwAD5lAgV6oVOuNdXIM4Ag/fe2062315b1ec3a6497219ab45348845/1533928189
+
 ***
 ## Additional Notes
 
 > (Gesture) Lift to check phone doesn't work
 
-> (Gesture) Swipe fingerprint for notifications doesn't work
+> (Gesture) Swipe fingerprint for notifications doesn't work. Apparently our hardware doesn't support the gesture feature.
 
 ***
 
