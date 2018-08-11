@@ -89,6 +89,8 @@ It has recently occurred to me that, according to `@gpoverkill`, that formatting
 
 ## Tested By:
 * Name - Version - Date
+> haikalizz - P-PR1-sGSI - 2018/08/09
+
 > ZeroInfinity - P-DP5-sGSI - 2018/07/25
 
 > ZeroInfinity - P-DP4-sGSI - 2018/07/20
