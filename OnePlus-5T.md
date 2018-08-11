@@ -79,7 +79,18 @@ It has recently occurred to me that, according to `@gpoverkill`, that formatting
 ***
 ## Known Bugs
 
-> Dash charger will charge, but after a few seconds/minutes, the device stops recognising as charging. However, the battery will continue to rise. Watch out because you risk overcharging if you leave it charging at 100% as usually chargers stop at that leve, and since the device/charger doesn't know if it's charging or not, it might not stop when the battery is at 100%.
+> Dash charger will charge, but after a few seconds/minutes, the device stops recognising as charging. However, the battery will continue to rise. Watch out because you risk overcharging if you leave it charging at 100% as usually chargers stop at that level, and since the device/charger doesn't know if it's charging or not, it might not stop when the battery is at 100%.
+
+***
+## Reverting back to OxygenOS
+
+> Those who wants to revert back to oos should go through the steps below
+
+> `1. Wipe System/Data/Cache in TWRP
+   2. Flash full oos zip (Not the incremental one)
+   3. Format data
+   4. Reboot`
+
 
 ***
 ## Workarounds
