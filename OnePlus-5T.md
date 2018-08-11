@@ -86,7 +86,7 @@ It has recently occurred to me that, according to `@gpoverkill`, that formatting
 
 > Those who wants to revert back to oos should go through the steps below
 
-> `1. Wipe System/Data/Cache in TWRP
+   1. Wipe System/Data/Cache in TWRP
    2. Flash full oos zip (Not the incremental one)
    3. Format data
    4. Reboot`
