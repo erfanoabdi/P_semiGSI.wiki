@@ -12,7 +12,7 @@
 > Working, Gcam FC in settings, panorama, lens blur on DP4
 
 * Speaker / Microphone
-> Working
+> Working (if mic is not working, look in Additional Notes bellow for fix)
 
 * Bluetooth
 > Working, Wi-Fi sometimes drops out when BT is on
@@ -54,6 +54,7 @@ Clean flash or else it will have fc's
 ## Additional Notes
 
 Stable, very smooth.
+If mic recording is not working (google voice search, google assistant or other apps) you need to flash in fastboot latest 8.1 July modem from XDA (https://forum.xda-developers.com/mi-a1/themes/twrp-baseband-modem-april-stock-rom-t3777901).
 
 ***
 
