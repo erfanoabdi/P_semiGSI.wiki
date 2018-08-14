@@ -12,6 +12,7 @@ Works - paired with Amazfit Pace
 Works
 
 * SIM / Mobile Data / ingoing voice calls / outgoing voice calls
+
 Works
 * VoLTE
 
