@@ -31,12 +31,12 @@
 
 > MOOKEE VENDOR AND SOME ADDITIONAL
 VISIT:- https://t.me/redmi5official to know more about installation steps
-Or ask t.me/androidpie9 for knowing more
+
 
 ***
 ## Additional Installation Notes
 
-> For installation instructions send a pm via this link :-https://t.me/Mad_boy_mad
+> For installation instructions send a pm via this link :-https://t.me/AndroidPie9
 
 ***
 ## Additional Notes
