@@ -29,7 +29,9 @@
 ***
 ## Working Tested Vendors
 
-> Los 15.1 30/06/2018 by Juanan - **UNDER BETA TESTING DUE TO BUGS!**
+> MOOKEE VENDOR AND SOME ADDITIONAL
+VISIT:- https://t.me/redmi5official to know more about installation steps
+Or ask t.me/androidpie9 for knowing more
 
 ***
 ## Additional Installation Notes
