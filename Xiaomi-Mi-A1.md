@@ -1,12 +1,12 @@
 # [Xiaomi Mi A1] - [tissot]
 
 ## Installation instructions
-> Visit [this XDA thread](https://forum.xda-developers.com/mi-a1/how-to/guide-install-android-p-dp3-mi-a1-t3817937) for the full instructions on how to install as well as several minor fixes and screenshots.
+> Visit [this telegraph](https://telegra.ph/How-to-flash-Pie-sGSI-UPDATED-01-06) for the full instructions on how to install as well as several minor fixes and screenshots.
 
 ## Notes
 > Please visit [this gist](https://gist.github.com/TheGabrielHoward/71d22d6d7c6bb71d02a37f8cc5dc8d3f) first before reporting further bugs in the [Telegram channel](https://t.me/psemigsi).
 
-## Hardware Support (as of July 28)
+## Hardware Support (as of Feb 9, 2019)
 
 * Camera / Flashlight:
 > Working, panorama, lens blur on DP4
@@ -16,6 +16,7 @@
 
 * Bluetooth
 > Working
+
 * Wi-Fi
 > Working
 
